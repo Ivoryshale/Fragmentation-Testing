@@ -17,4 +17,4 @@ Canvas.height = "800";
 Canvas.width = "1600";
 document.body.append(Canvas);
 
-CreateWall(Canvas, 20, 10, 100, 0.5)
+CreateWall(Canvas, 20, 10, 100, 100, 0.8)
