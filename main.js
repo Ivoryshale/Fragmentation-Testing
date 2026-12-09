@@ -1,10 +1,20 @@
 //Setup
 import CreateWall from "./CreateWall.js"
 
+//Settings
+SettingsPanel = document.createElement("div");
+SettingsPanel.width = "200px";
+SettingsPanel.style.height = "window.innerHeight";
+SettingsPanel.style.width = "window.innerWidth";
+SettingsPanel.style.left = "0px";
+SettingsPanel.style.top = "0px";
+SettingsPanel.outline = "2px solid #000000";
+document.body.append(SettingsPanel);
+
 //Canvas
-const Canvas = document.createElement("canvas");
+Canvas = document.createElement("canvas");
 Canvas.height = "800";
-Canvas.width = "1600"
+Canvas.width = "1600";
 document.body.append(Canvas);
 
-CreateWall(Canvas, 20, 10, 100, 100, 0.8);
+CreateWall(Canvas, 20, 10, 100, 0.5)
