@@ -3,12 +3,12 @@ import CreateWall from "./CreateWall.js"
 
 //Settings
 let SettingsPanel = document.createElement("div");
-SettingsPanel.width = "200px";
-SettingsPanel.style.height = "window.innerHeight";
-SettingsPanel.style.width = "window.innerWidth";
+SettingsPanel.style.height = window.innerHeight + "px";
+SettingsPanel.style.width = "200px";
+SettingsPanel.style.position = "fixed";
 SettingsPanel.style.left = "0px";
 SettingsPanel.style.top = "0px";
-SettingsPanel.outline = "2px solid #000000";
+SettingsPanel.style.outline = "2px solid #000000";
 document.body.append(SettingsPanel);
 
 //Canvas
