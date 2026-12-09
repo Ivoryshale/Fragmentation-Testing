@@ -55,7 +55,7 @@ export default function CreateWall(Canvas, Width, Height, FragmentWidth, Fragmen
         };
         
         CanvasContext.closePath();
-        CanvasContext.lineWidth = 3;
+        CanvasContext.lineWidth = 2;
         CanvasContext.strokeStyle = "black";
         CanvasContext.stroke();
     };
