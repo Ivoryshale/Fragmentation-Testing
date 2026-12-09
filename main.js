@@ -12,7 +12,7 @@ SettingsPanel.outline = "2px solid #000000";
 document.body.append(SettingsPanel);
 
 //Canvas
-Canvas = document.createElement("canvas");
+let Canvas = document.createElement("canvas");
 Canvas.height = "800";
 Canvas.width = "1600";
 document.body.append(Canvas);
