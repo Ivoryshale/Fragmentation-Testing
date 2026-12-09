@@ -1,4 +1,4 @@
-export default function CreateWall(Canvas, Width, Height, FragmentSize, Randomness) {
+export default function CreateWall(Canvas, Width, Height, FragmentWidth, FragmentHeight, Randomness) {
     let CanvasContext = Canvas.getContext("2d");
 
     let Fragments = [];
@@ -36,8 +36,8 @@ export default function CreateWall(Canvas, Width, Height, FragmentSize, Randomne
                     Vertex.X = ConnectedVertex.X - 1;
                     Vertex.Y = ConnectedVertex.Y;
     			} else {
-    				Vertex.X = [0, 1, 1, 0][VertexCount] + (Math.random() * 0.5 * [-1, 1, 1, -1][VertexCount]);
-    				Vertex.Y = [0, 0, 1, 1][VertexCount] + (Math.random() * 0.5 * [-1, -1, 1, 1][VertexCount]);
+    				Vertex.X = [0, 1, 1, 0][VertexCount] + (Math.random() * Randomness * 0.5 * [-1, 1, 1, -1][VertexCount]);
+    				Vertex.Y = [0, 0, 1, 1][VertexCount] + (Math.random() * Randomness * 0.5 * [-1, -1, 1, 1][VertexCount]);
     			}
     
     			Fragment.push(Vertex);
@@ -51,7 +51,7 @@ export default function CreateWall(Canvas, Width, Height, FragmentSize, Randomne
     for (let FragmentCount = 0; FragmentCount < Fragments.length; FragmentCount++) {
         CanvasContext.beginPath();
         for (let VertexCount = 0; VertexCount < 4; VertexCount++) {
-            CanvasContext.lineTo((Fragments[FragmentCount][VertexCount].X + Fragments[FragmentCount].X)*100, (Fragments[FragmentCount][VertexCount].Y + Fragments[FragmentCount].Y)*100);
+            CanvasContext.lineTo((Fragments[FragmentCount][VertexCount].X + Fragments[FragmentCount].X)*FragmentWidth, (Fragments[FragmentCount][VertexCount].Y + Fragments[FragmentCount].Y)*FragmentHeight);
         };
         
         CanvasContext.closePath();
