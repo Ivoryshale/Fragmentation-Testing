@@ -2,7 +2,7 @@
 import CreateWall from "./CreateWall.js"
 
 //Settings
-SettingsPanel = document.createElement("div");
+let SettingsPanel = document.createElement("div");
 SettingsPanel.width = "200px";
 SettingsPanel.style.height = "window.innerHeight";
 SettingsPanel.style.width = "window.innerWidth";
