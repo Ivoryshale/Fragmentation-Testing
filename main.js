@@ -2,7 +2,6 @@
 import CreateWall from "./CreateWall.js"
 
 //Settings
-/*
 let SettingsPanel = document.createElement("div");
 SettingsPanel.style.height = window.innerHeight + "px";
 SettingsPanel.style.width = "200px";
@@ -11,10 +10,16 @@ SettingsPanel.style.left = "0px";
 SettingsPanel.style.top = "0px";
 SettingsPanel.style.outline = "2px solid #000000";
 document.body.append(SettingsPanel);
-*/
 
+let FragmentButton
+
+let FragmentWidthInput = document.createElement("input");
+FragmentWidthInput.
+
+  
 //Canvas
 let Canvas = document.createElement("canvas");
+Canvas.style.left = "200px"
 Canvas.height = "800";
 Canvas.width = "1600";
 document.body.append(Canvas);
