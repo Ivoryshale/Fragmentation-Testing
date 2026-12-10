@@ -11,7 +11,7 @@ SettingsPanel.style.outline = "2px solid #000000";
 document.body.append(SettingsPanel);
 
 setInterval(() => {
-    SettingsPanel.style.height = window.innerHeigh + "px";
+    SettingsPanel.style.height = window.innerHeight + "px";
 });
 
 
