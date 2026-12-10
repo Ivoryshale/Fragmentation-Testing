@@ -3,13 +3,16 @@ import CreateWall from "./CreateWall.js"
 
 //Settings
 let SettingsPanel = document.createElement("div");
-SettingsPanel.style.height = window.innerHeight+ 1000 + "px";
 SettingsPanel.style.width = "200px";
 SettingsPanel.style.position = "fixed";
 SettingsPanel.style.left = "0px";
 SettingsPanel.style.top = "0px";
 SettingsPanel.style.outline = "2px solid #000000";
 document.body.append(SettingsPanel);
+
+setInterval(() => {
+    SettingsPanel.style.height = window.innerHeigh + "px";
+});
 
 
 let FragmentWidthInput = document.createElement("input");
