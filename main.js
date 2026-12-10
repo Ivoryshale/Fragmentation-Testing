@@ -18,11 +18,13 @@ setInterval(() => {
 let FragmentWidthInput = document.createElement("input");
 FragmentWidthInput.type = "number";
 FragmentWidthInput.value = 50;
+SettingsPanel.append(FragmentWidthInput);
 
 //FragmentHeight
 let FragmentHeightInput = document.createElement("input");
 FragmentHeightInput.type = "number";
 FragmentHeightInput.value = 50;
+SettingsPanel.append(FragmentHeightInput);
 
 //Create Wall
 let CreateWallButton = document.createElement("button");
