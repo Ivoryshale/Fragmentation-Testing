@@ -16,9 +16,10 @@ let FragmentWidthInput = document.createElement("input");
 FragmentWidthInput.
 
 
-let CreateButton = document.createElement("button");
-CreateButton.innerHTML = "CreateWall"
-CreateButton.onclick = CreateWall()
+let CreateWallButton = document.createElement("button");
+CreateWallButton.innerHTML = "CreateWall"
+CreateWallButton.addEventListener("click", () => CreateWall(CreateWall(Canvas, 20, 10, 100, 100, 0.8)));
+SettingsPanel.append(CreateWallButton);
 
   
 //Canvas
@@ -27,5 +28,3 @@ Canvas.style.left = "200px"
 Canvas.height = "800";
 Canvas.width = "1600";
 document.body.append(Canvas);
-
-CreateWall(Canvas, 20, 10, 100, 100, 0.8)
