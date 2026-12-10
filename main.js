@@ -28,7 +28,7 @@ SettingsPanel.append(CreateWallButton);
   
 //Canvas
 let Canvas = document.createElement("canvas");
-SettingsPanel.style.position = "fixed";
+Canvas.style.position = "fixed";
 Canvas.style.left = "200px"
 Canvas.height = "800";
 Canvas.width = "1600";
