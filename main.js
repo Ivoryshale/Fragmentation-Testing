@@ -15,12 +15,18 @@ setInterval(() => {
 });
 
 //FragmentWidth
+let FragmentWidthLabel = document.createElement("label");
+FragmentWidthLabel.innerHTML = "Fragment Width: ";
+
 let FragmentWidthInput = document.createElement("input");
 FragmentWidthInput.type = "number";
 FragmentWidthInput.value = 50;
 SettingsPanel.append(FragmentWidthInput);
 
 //FragmentHeight
+let FragmentHeightLabel = document.createElement("label");
+FragmentHeightLabel.innerHTML = "Fragment Height: ";
+
 let FragmentHeightInput = document.createElement("input");
 FragmentHeightInput.type = "number";
 FragmentHeightInput.value = 50;
