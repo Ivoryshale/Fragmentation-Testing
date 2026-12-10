@@ -21,6 +21,8 @@ FragmentWidthLabel.innerHTML = "Fragment Width: ";
 let FragmentWidthInput = document.createElement("input");
 FragmentWidthInput.type = "number";
 FragmentWidthInput.value = 50;
+
+FragmentWidthLabel.append(FragmentWidthInput);
 SettingsPanel.append(FragmentWidthInput);
 
 //FragmentHeight
@@ -30,6 +32,8 @@ FragmentHeightLabel.innerHTML = "Fragment Height: ";
 let FragmentHeightInput = document.createElement("input");
 FragmentHeightInput.type = "number";
 FragmentHeightInput.value = 50;
+
+FragmentHeightLabel.append(FragmentHeightInput);
 SettingsPanel.append(FragmentHeightInput);
 
 //Create Wall
