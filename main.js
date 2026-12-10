@@ -13,7 +13,7 @@ document.body.append(SettingsPanel);
 
 
 let FragmentWidthInput = document.createElement("input");
-FragmentWidthInput.type = number;
+FragmentWidthInput.type = "number";
 FragmentWidthInput.value = 50;
 
 
