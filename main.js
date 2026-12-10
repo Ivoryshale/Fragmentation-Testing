@@ -11,10 +11,14 @@ SettingsPanel.style.top = "0px";
 SettingsPanel.style.outline = "2px solid #000000";
 document.body.append(SettingsPanel);
 
-let FragmentButton
 
 let FragmentWidthInput = document.createElement("input");
 FragmentWidthInput.
+
+
+let CreateButton = document.createElement("button");
+CreateButton.innerHTML = "CreateWall"
+CreateButton.onclick = CreateWall()
 
   
 //Canvas
