@@ -23,7 +23,7 @@ FragmentWidthInput.type = "number";
 FragmentWidthInput.value = 50;
 
 FragmentWidthLabel.append(FragmentWidthInput);
-SettingsPanel.append(FragmentWidthInput);
+SettingsPanel.append(FragmentWidthLabel);
 
 //FragmentHeight
 let FragmentHeightLabel = document.createElement("label");
@@ -34,7 +34,7 @@ FragmentHeightInput.type = "number";
 FragmentHeightInput.value = 50;
 
 FragmentHeightLabel.append(FragmentHeightInput);
-SettingsPanel.append(FragmentHeightInput);
+SettingsPanel.append(FragmentHeightLabel);
 
 //Create Wall
 let CreateWallButton = document.createElement("button");
