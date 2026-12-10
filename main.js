@@ -24,7 +24,7 @@ let CreateWallButton = document.createElement("button");
 CreateWallButton.innerHTML = "CreateWall"
 CreateWallButton.addEventListener("click", () => {
     Canvas.getContext("2d").clearRect(0, 0, Canvas.width, Canvas.height)
-    CreateWall(Canvas, 20, 10, 100, 100, 0.8);
+    CreateWall(Canvas, 40, 20, FragmentWidthInput.value, 50, 0.8);
 });
 SettingsPanel.append(CreateWallButton);
 
