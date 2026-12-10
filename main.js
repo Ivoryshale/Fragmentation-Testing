@@ -3,8 +3,9 @@ import CreateWall from "./CreateWall.js"
 
 //Settings
 let SettingsPanel = document.createElement("div");
-SettingsPanel.style.width = "200px";
 SettingsPanel.style.position = "fixed";
+SettingsPanel.style.width = "200px";
+SettingsPanel.style.height = "100vh"
 SettingsPanel.style.left = "0px";
 SettingsPanel.style.top = "0px";
 SettingsPanel.style.outline = "2px solid #000000";
@@ -41,7 +42,7 @@ let CreateWallButton = document.createElement("button");
 CreateWallButton.innerHTML = "CreateWall"
 CreateWallButton.addEventListener("click", () => {
     Canvas.getContext("2d").clearRect(0, 0, Canvas.width, Canvas.height)
-    CreateWall(Canvas, 40, 20, FragmentWidthInput.value, 50, 0.8);
+    CreateWall(Canvas, 40, 20, FragmentWidthInput.value, FragmentHeightInput.value, 0.8);
 });
 SettingsPanel.append(CreateWallButton);
 
