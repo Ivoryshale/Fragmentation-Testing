@@ -14,12 +14,17 @@ setInterval(() => {
     SettingsPanel.style.height = window.innerHeight + "px";
 });
 
-
+//FragmentWidth
 let FragmentWidthInput = document.createElement("input");
 FragmentWidthInput.type = "number";
 FragmentWidthInput.value = 50;
 
+//FragmentHeight
+let FragmentHeightInput = document.createElement("input");
+FragmentHeightInput.type = "number";
+FragmentHeightInput.value = 50;
 
+//Create Wall
 let CreateWallButton = document.createElement("button");
 CreateWallButton.innerHTML = "CreateWall"
 CreateWallButton.addEventListener("click", () => {
