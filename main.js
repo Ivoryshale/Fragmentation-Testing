@@ -11,9 +11,6 @@ SettingsPanel.style.top = "0px";
 SettingsPanel.style.outline = "2px solid #000000";
 document.body.append(SettingsPanel);
 
-setInterval(() => {
-    SettingsPanel.style.height = window.innerHeight + "px";
-});
 
 //FragmentWidth
 let FragmentWidthLabel = document.createElement("label");
@@ -26,6 +23,7 @@ FragmentWidthInput.value = 50;
 FragmentWidthLabel.append(FragmentWidthInput);
 SettingsPanel.append(FragmentWidthLabel);
 
+
 //FragmentHeight
 let FragmentHeightLabel = document.createElement("label");
 FragmentHeightLabel.innerHTML = "Fragment Height: ";
@@ -36,6 +34,7 @@ FragmentHeightInput.value = 50;
 
 FragmentHeightLabel.append(FragmentHeightInput);
 SettingsPanel.append(FragmentHeightLabel);
+
 
 //Create Wall
 let CreateWallButton = document.createElement("button");
