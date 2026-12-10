@@ -13,7 +13,8 @@ document.body.append(SettingsPanel);
 
 
 let FragmentWidthInput = document.createElement("input");
-FragmentWidthInput.
+FragmentWidthInput.type = number;
+FragmentWidthInput.value = 50;
 
 
 let CreateWallButton = document.createElement("button");
