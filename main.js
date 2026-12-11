@@ -18,7 +18,7 @@ FragmentWidthLabel.innerHTML = "Fragment Width:";
 
 let FragmentWidthInput = document.createElement("input");
 FragmentWidthInput.type = "number";
-FragmentWidthInput.value = 50;
+FragmentWidthInput.value = 40;
 
 FragmentWidthLabel.append(FragmentWidthInput);
 SettingsPanel.append(FragmentWidthLabel);
@@ -30,7 +30,7 @@ FragmentHeightLabel.innerHTML = "Fragment Height:";
 
 let FragmentHeightInput = document.createElement("input");
 FragmentHeightInput.type = "number";
-FragmentHeightInput.value = 50;
+FragmentHeightInput.value = 40;
 
 FragmentHeightLabel.append(FragmentHeightInput);
 SettingsPanel.append(FragmentHeightLabel);
@@ -41,7 +41,7 @@ RandomnessLabel.innerHTML = "Randomness:";
 
 let RandomnessInput = document.createElement("input");
 RandomnessInput.type = "number";
-RandomnessInput.value = 50;
+RandomnessInput.value = 1;
 
 RandomnessLabel.append(RandomnessInput);
 SettingsPanel.append(RandomnessLabel);
