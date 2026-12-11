@@ -35,13 +35,24 @@ FragmentHeightInput.value = 50;
 FragmentHeightLabel.append(FragmentHeightInput);
 SettingsPanel.append(FragmentHeightLabel);
 
+//Randomness
+let RandomnessLabel = document.createElement("label");
+RandomnessLabel.innerHTML = "Fragment Height: ";
+
+let RandomnessInput = document.createElement("input");
+RandomnessInput.type = "number";
+RandomnessInput.value = 50;
+
+RandomnessLabel.append(RandomnessInput);
+SettingsPanel.append(RandomnessLabel);
+
 
 //Create Wall
 let CreateWallButton = document.createElement("button");
 CreateWallButton.innerHTML = "CreateWall"
 CreateWallButton.addEventListener("click", () => {
     Canvas.getContext("2d").clearRect(0, 0, Canvas.width, Canvas.height)
-    CreateWall(Canvas, 40, 20, FragmentWidthInput.value, FragmentHeightInput.value, 0.8);
+    CreateWall(Canvas, 50, 50, FragmentWidthInput.value, FragmentHeightInput.value, RandomnessInput.value);
 });
 SettingsPanel.append(CreateWallButton);
 
